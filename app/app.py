@@ -27,7 +27,7 @@ from google.genai import types as genai_types
 # -------------------------------
 # Chatbot API configuration
 # -------------------------------
-CHATBOT_API_KEY = "AIzaSyBiYNDMticjUhBzOUO41-J9HHJB5nUJQH8" 
+CHATBOT_API_KEY = "_____API_KEY___XXXXX" 
 # client for Gemini Developer API
 chat_client = genai.Client(api_key=CHATBOT_API_KEY)
 
